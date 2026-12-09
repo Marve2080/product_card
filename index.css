@@ -50,6 +50,7 @@ p {
 }
 .small {
   font-size: 7px;
+  text-decoration: line-through;
 }
 
 button {
