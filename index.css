@@ -80,3 +80,13 @@ button {
 .num {
   font-size: 8px;
 }
+@media (max-width: 680px) {
+  button {
+    padding: 5px 15px 5px 15px;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+}
