@@ -1,0 +1,81 @@
+body {
+  height: 100vh;
+  background-color: rgb(201, 197, 197);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.container {
+  background-color: #fff;
+  height: 300px;
+  width: 185px;
+  border-radius: 20px;
+  padding: 6px;
+}
+
+img {
+  height: 50%;
+  width: 100%;
+  border-radius: 15px;
+}
+
+h2 {
+  font-size: 13px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 0;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.price {
+  font-size: 13px;
+  margin: 0 0 5px 0;
+}
+
+.text {
+  font-size: 8px;
+  margin-bottom: 0;
+}
+
+.percent {
+  background-color: #000;
+  border-radius: 30px;
+  font-size: 8px;
+  color: #fff;
+  padding: 2px 5px;
+}
+.small {
+  font-size: 7px;
+}
+
+button {
+  border-radius: 50px;
+  font-size: 8px;
+  text-align: center;
+  padding: 7px 23px 7px 23px;
+  margin-top: 3px;
+}
+
+.black {
+  background-color: #000;
+  border: none;
+  color: #fff;
+}
+
+.white {
+  border: 1px solid black;
+}
+
+.star {
+  font-size: 8.5px;
+  padding: 2px;
+  margin: 0;
+}
+
+.num {
+  font-size: 8px;
+}
